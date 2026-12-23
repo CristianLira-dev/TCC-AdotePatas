@@ -1,96 +1,114 @@
-# 🐶🐱 AdotePatas
+<div align="center">
+  <a href="https://adotepatas.page.gd/"><img src="./AdotePatas/images/global/Logo-Nome.png" width="230" alt="Adote Patas"></a>
+  <h1>Adote Patas · Adote Vidas</h1>
+  <p>Uma plataforma de adoção responsável para quem procura um pet<br>e para quem cuida dele enquanto espera por um lar.</p>
+  <p>
+    <strong><a href="https://adotepatas.page.gd/">Acessar o site</a></strong>
+    &nbsp; · &nbsp; <a href="#galeria">Ver as telas</a>
+    &nbsp; · &nbsp; <a href="#campanha-para-instagram">Campanha</a>
+    &nbsp; · &nbsp; <a href="#ambiente-local">Rodar localmente</a>
+  </p>
+</div>
 
-<img width="1919" height="909" alt="image" src="https://github.com/user-attachments/assets/26777266-3f23-481c-bdb7-68148a948a06" />
-> *Conectando corações a novos lares: Uma plataforma completa para adoção responsável.*
+[![Demonstração em quatro etapas: entrar, conhecer a gata Jujuba, responder ao formulário sobre o lar e conversar com a ONG.](./docs/demonstracao.gif)](./docs/demonstracao.gif)
 
-## 💻 Sobre o Projeto
+<p align="center"><sub>15 segundos · Abertura e ficha reais do app. O formulário e a conversa são simulações com respostas fictícias.</sub></p>
 
-O **AdotePatas** é uma solução Full-Stack robusta desenvolvida para facilitar o encontro entre ONGs/protetores e pessoas interessadas em adotar. 
+## Como pedir a adoção da Jujuba
 
-Diferente de catálogos simples, este sistema gerencia **todo o fluxo de adoção**: desde o cadastro e geolocalização do animal, passando pela comunicação via chat, até a moderação de segurança realizada por administradores.
+A Jujuba tem cinco anos, é castrada e vacinada. Mas quem já tem outro gato em casa talvez queira saber mais: **como ela se dá com outros animais?** No Adote Patas, essa conversa começa na própria ficha do pet.
 
-🔗 **Acesse o projeto online:** [https://adotepatas.page.gd](https://adotepatas.page.gd)
+1. **Encontre um pet.** Clique em **Quero adotar** e entre na sua conta. No catálogo, pesquise pelo nome, filtre por características como “Dócil” e salve os favoritos.
+2. **Conheça a história dele.** Abra a ficha para ver fotos, idade, porte, cuidados de saúde e localização aproximada.
+3. **Apresente sua casa.** Em **Quero Adotar!**, responda às perguntas sobre moradia, convivência e experiência com animais. Selecione **Enviar Solicitação**.
+4. **Fale com o responsável.** O envio abre um chat vinculado ao pedido. A ONG ou o protetor pode tirar dúvidas, acompanhar a entrevista e registrar a decisão. Quando a adoção é concluída, o pet sai da lista de disponíveis.
 
----
+## Galeria
 
-## ✨ Funcionalidades Principais
-
-### 👤 Área do Usuário (Doador e Adotante)
-- [x] **Cadastro Multi-perfil:** Registro diferenciado para **Pessoas Físicas** e **ONGs**.
-- [x] **Gestão de Perfil:** Edição de dados pessoais e personalização de banner de perfil.
-- [x] **Interatividade:** Sistema de "Curtir" (Favoritos) e envio de formulário de interesse.
-- [x] **Chat Integrado:** Comunicação direta em tempo real entre interessado e doador.
-- [x] **Segurança:** Recuperação de senha ("Esqueci minha senha").
-
-### 🐾 Gestão de Pets
-- [x] **CRUD Completo:** Cadastro, Edição e Visualização de animais.
-- [x] **Geolocalização:** Integração com **Google Maps API** para visualizar pets próximos.
-- [x] **Busca Avançada:** Filtros por nome, espécie, porte e localização.
-
-### 🛡️ Painel Administrativo (Back-office)
-- [x] **Dashboard Geral:** Visão macro de usuários, ONGs, pets e adoções em andamento.
-- [x] **Sistema de Moderação:** Todo pet cadastrado entra em "Análise". O admin aprova ou reprova para impedir conteúdo ilícito.
-- [x] **Controle de Usuários:** Visualização e gestão da base de cadastros.
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-O projeto foi construído com foco em **Performance** e **Regras de Negócio**:
-
-- **Front-End:** HTML5, CSS3, JavaScript (ES6+).
-- **Back-End:** PHP 8.3 com núcleo modular de segurança, serviços e páginas estruturadas.
-- **Banco de Dados:** MySQL (Relacional).
-- **APIs Externas:** Google Maps Platform (Maps JavaScript API).
-
----
-
-## 📸 Galeria do Projeto
-
-| Tela Perfil | Tela dos Pets |
+| Início | Ficha do pet |
 | :---: | :---: |
-| <img width="1919" height="905" alt="image" src="https://github.com/user-attachments/assets/d4ee4248-713e-4e61-9020-00069d10dc4d" /> | <img width="1919" height="912" alt="image" src="https://github.com/user-attachments/assets/3bedfc75-62c2-4981-8ebf-76f54d51adab" /> |
+| [![Página inicial com o botão Quero adotar e um filhote de cachorro](./docs/telas/inicio.webp)](./docs/telas/inicio.webp) | [![Galeria de fotos e ficha da gata Jujuba, com idade, vacinação e porte](./docs/telas/jujuba.webp)](./docs/telas/jujuba.webp) |
+| **Conversas** | **Moderação** |
+| [![Chat com a ONG e lista de conversas organizadas por pet](./docs/telas/conversas.webp)](./docs/telas/conversas.webp) | [![Painel administrativo com o cadastro do Pipoca aguardando análise](./docs/telas/moderacao.webp)](./docs/telas/moderacao.webp) |
 
-| Chat | Painel Admin |
-| :---: | :---: |
-| <img width="1919" height="912" alt="image" src="https://github.com/user-attachments/assets/febb3b7f-16c5-4d7a-92ff-a07dda58c102" /> | <img width="1919" height="913" alt="image" src="https://github.com/user-attachments/assets/243f613c-f771-4c39-99ac-ccd9ab91cce5" /> |
+Protetores e ONGs cadastram os animais, enviam fotos e recebem solicitações. A equipe de moderação analisa os anúncios antes da publicação e verifica os cadastros das ONGs.
 
----
+## Campanha para Instagram
 
-## 💡 Desafios e Aprendizados
+<p align="center">
+  <a href="./docs/instagram/01-sofa.jpg"><img width="32%" src="./docs/instagram/01-sofa.jpg" alt="Cão caramelo no sofá. Cabe mais um no sofá? Conheça os pets disponíveis."></a>
+  <a href="./docs/instagram/02-rotina.jpg"><img width="32%" src="./docs/instagram/02-rotina.jpg" alt="Gato preto e branco. Como é a rotina dele? Pergunte pelo chat."></a>
+  <a href="./docs/instagram/03-lar.jpg"><img width="32%" src="./docs/instagram/03-lar.jpg" alt="Mulher abraça um cão caramelo. Um lar pra vida toda. Adote com responsabilidade."></a>
+</p>
 
-O maior desafio técnico deste projeto foi a implementação do **Sistema de Moderação e Chat**.
-- Para o chat, precisei estruturar o banco de dados para armazenar as mensagens de forma relacional entre dois usuários.
-- A integração com o **Google Maps** exigiu manipulação de coordenadas e renderização de pinos dinâmicos baseados no banco de dados MySQL.
+**Um lar pra vida toda.** Três posts conceituais para o feed, com imagens geradas por IA. Os animais das peças são ilustrativos e não representam anúncios de adoção.
 
----
+[Ver artes em tamanho completo · 1080 × 1350 px](./docs/instagram/)
 
-## 🔐 Segurança e privacidade
+## Como funciona por dentro
 
-- Sessões com cookies `HttpOnly`, `Secure` em HTTPS e `SameSite=Lax`.
-- CSRF obrigatório em operações de escrita, inclusive requisições `fetch`.
-- Senhas armazenadas com `password_hash` e tokens de recuperação armazenados como hash.
-- Uploads verificados por MIME real, tamanho e assinatura de imagem.
-- Exclusões executadas por `POST`, com autorização e trilha de auditoria.
-- Exportação de dados e solicitação de exclusão da conta.
-- Endereço do responsável exibido somente de forma aproximada.
+O backend em **PHP 8.3** acessa o **MySQL** via PDO. A interface combina HTML, CSS, Bootstrap 5 e JavaScript. O Composer gerencia as dependências, incluindo o PHPMailer para os e-mails transacionais.
 
-## 🚀 Configuração e atualização
+| Parte do sistema | Decisão de implementação |
+| --- | --- |
+| [Solicitações](./AdotePatas/processa-adocao.php) | Uma transação registra o novo pedido, as respostas, a conversa e a primeira mensagem. Uma falha posterior no SMTP não desfaz o pedido. |
+| [Chat](./AdotePatas/chat.php) | As conversas são vinculadas ao pet e à solicitação. Além da conexão WebSocket, o cliente consulta novas mensagens a cada três segundos. |
+| [Adoção](./AdotePatas/atualizar-status-adocao.php) | O servidor verifica quem pode alterar o pedido. O adotante pode cancelar a solicitação; a conclusão marca o animal como adotado. |
+| [Segurança](./AdotePatas/app/security.php) | Cookies de sessão com `HttpOnly`, `SameSite=Lax` e `Secure` em HTTPS, proteção CSRF e limite de tentativas. |
+| [Anexos](./AdotePatas/app/upload.php) | Validação de tamanho e tipo de arquivo. O [acesso aos anexos do chat](./AdotePatas/chat-anexo/index.php) exige autorização. |
 
-1. Copie `AdotePatas/.env.example` para `AdotePatas/.env` e preencha banco, SMTP, URL e destinatário de contato.
-2. Execute `composer install` dentro de `AdotePatas/`.
-3. Faça backup do banco e aplique, em ordem, os arquivos de `AdotePatas/database/migrations/`.
-4. Execute `php AdotePatas/scripts/migrate-admin-passwords.php` uma única vez para migrar instalações antigas.
-5. Revogue qualquer senha SMTP que tenha aparecido em commits anteriores e gere uma nova credencial.
+A área de privacidade permite exportar dados e solicitar a exclusão da conta. Consulte as [notas de implementação](./IMPLEMENTACAO-MELHORIAS.md) para ver as regras de moderação, auditoria e recuperação de senha.
 
-O deploy executa validação do Composer, auditoria de dependências, lint PHP e testes antes da sincronização por FTP.
+## Ambiente local
 
-## 🧪 Testes
+> [!IMPORTANT]
+> O repositório contém [migrações incrementais](./AdotePatas/database/migrations/), mas não o esquema inicial completo. Para uma instalação nova, solicite à equipe uma cópia da estrutura do banco **sem dados pessoais**. A migração sozinha não prepara um banco vazio.
+
+Use Apache com `mod_rewrite` e suporte a `.htaccess`, PHP 8.3 com `pdo_mysql`, `mbstring` e `fileinfo`, MySQL e Composer 2.
+
+### 1. Instale as dependências
+
+Na raiz de documentos do Apache (por exemplo, `htdocs` no XAMPP), execute:
 
 ```bash
-php AdotePatas/tests/security_test.php
+git clone https://github.com/CristianLira-dev/TCC-AdotePatas.git
+cd TCC-AdotePatas/AdotePatas
+composer install
+cp .env.example .env
 ```
 
-O ambiente de produção deve manter `.env`, uploads, logs, testes e migrações fora da sincronização pública.
+No PowerShell, o comando para copiar o arquivo é `Copy-Item .env.example .env`.
 
-Consulte [IMPLEMENTACAO-MELHORIAS.md](IMPLEMENTACAO-MELHORIAS.md) para o inventário da entrega, ordem de implantação e critérios de aceite.
+### 2. Configure o ambiente e o banco
+
+Edite o `.env` usando o [arquivo de exemplo](./AdotePatas/.env.example). Mantenha as credenciais fora do Git.
+
+| Variáveis | Configuração |
+| --- | --- |
+| `APP_URL` | `http://localhost/TCC-AdotePatas/AdotePatas` |
+| `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` | Conexão com o banco de desenvolvimento. |
+| `SMTP_*`, `MAIL_FROM_*`, `CONTACT_RECIPIENT` | Servidor de e-mail, remetente e destinatário do formulário de contato. Use credenciais de teste. |
+
+Importe a estrutura inicial. Antes de atualizar um banco existente, faça backup, confira duplicidades e aplique apenas as migrações pendentes em ordem de data. O [guia do banco](./AdotePatas/database/README.md) descreve as verificações e a migração única das senhas administrativas legadas.
+
+### 3. Verifique a instalação
+
+Com Apache e MySQL em execução, abra [o app local](http://localhost/TCC-AdotePatas/AdotePatas/). Mantenha esse caminho em `localhost`, pois algumas páginas o utilizam para montar os links.
+
+Dentro de `AdotePatas/`, execute:
+
+```bash
+composer validate --strict --no-check-publish
+composer audit --locked --no-interaction
+php tests/security_test.php
+```
+
+O [fluxo de publicação](./.github/workflows/deploy.yml) também verifica a sintaxe dos arquivos PHP antes do envio por FTP. A sincronização parte de `AdotePatas/` e exclui credenciais, uploads, logs, testes, scripts e migrações.
+
+## Equipe
+
+Trabalho de Conclusão de Curso em **Informática para Internet** na **ETEC de Praia Grande**.
+
+[Cristian Lira](https://github.com/CristianLira-dev) · Diogo Rodrigues · Marcella Rossinoli · Inácio Andrade · Giulia Baptista
+
+[Sobre o projeto](./AdotePatas/Sobre-nos.php) · [Licença](./LICENSE)
