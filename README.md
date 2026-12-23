@@ -6,7 +6,6 @@
     <strong><a href="https://adotepatas.page.gd/">Acessar o site</a></strong>
     &nbsp; · &nbsp; <a href="#galeria">Ver as telas</a>
     &nbsp; · &nbsp; <a href="#campanha-para-instagram">Campanha</a>
-    &nbsp; · &nbsp; <a href="#ambiente-local">Rodar localmente</a>
   </p>
 </div>
 
@@ -58,52 +57,6 @@ O backend em **PHP 8.3** acessa o **MySQL** via PDO. A interface combina HTML, C
 | [Anexos](./AdotePatas/app/upload.php) | Validação de tamanho e tipo de arquivo. O [acesso aos anexos do chat](./AdotePatas/chat-anexo/index.php) exige autorização. |
 
 A área de privacidade permite exportar dados e solicitar a exclusão da conta. Consulte as [notas de implementação](./IMPLEMENTACAO-MELHORIAS.md) para ver as regras de moderação, auditoria e recuperação de senha.
-
-## Ambiente local
-
-> [!IMPORTANT]
-> O repositório contém [migrações incrementais](./AdotePatas/database/migrations/), mas não o esquema inicial completo. Para uma instalação nova, solicite à equipe uma cópia da estrutura do banco **sem dados pessoais**. A migração sozinha não prepara um banco vazio.
-
-Use Apache com `mod_rewrite` e suporte a `.htaccess`, PHP 8.3 com `pdo_mysql`, `mbstring` e `fileinfo`, MySQL e Composer 2.
-
-### 1. Instale as dependências
-
-Na raiz de documentos do Apache (por exemplo, `htdocs` no XAMPP), execute:
-
-```bash
-git clone https://github.com/CristianLira-dev/TCC-AdotePatas.git
-cd TCC-AdotePatas/AdotePatas
-composer install
-cp .env.example .env
-```
-
-No PowerShell, o comando para copiar o arquivo é `Copy-Item .env.example .env`.
-
-### 2. Configure o ambiente e o banco
-
-Edite o `.env` usando o [arquivo de exemplo](./AdotePatas/.env.example). Mantenha as credenciais fora do Git.
-
-| Variáveis | Configuração |
-| --- | --- |
-| `APP_URL` | `http://localhost/TCC-AdotePatas/AdotePatas` |
-| `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD` | Conexão com o banco de desenvolvimento. |
-| `SMTP_*`, `MAIL_FROM_*`, `CONTACT_RECIPIENT` | Servidor de e-mail, remetente e destinatário do formulário de contato. Use credenciais de teste. |
-
-Importe a estrutura inicial. Antes de atualizar um banco existente, faça backup, confira duplicidades e aplique apenas as migrações pendentes em ordem de data. O [guia do banco](./AdotePatas/database/README.md) descreve as verificações e a migração única das senhas administrativas legadas.
-
-### 3. Verifique a instalação
-
-Com Apache e MySQL em execução, abra [o app local](http://localhost/TCC-AdotePatas/AdotePatas/). Mantenha esse caminho em `localhost`, pois algumas páginas o utilizam para montar os links.
-
-Dentro de `AdotePatas/`, execute:
-
-```bash
-composer validate --strict --no-check-publish
-composer audit --locked --no-interaction
-php tests/security_test.php
-```
-
-O [fluxo de publicação](./.github/workflows/deploy.yml) também verifica a sintaxe dos arquivos PHP antes do envio por FTP. A sincronização parte de `AdotePatas/` e exclui credenciais, uploads, logs, testes, scripts e migrações.
 
 ## Equipe
 
